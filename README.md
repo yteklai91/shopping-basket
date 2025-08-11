@@ -1,4 +1,4 @@
-# Event-Driven Shopping Basket: A Modern Take on E-Commerce Architecture 🛒
+# Event-Driven Shopping Basket: A Modern Take on E-Commerce Architecture 
 
 ## Introduction
 
@@ -30,7 +30,7 @@ If one service goes down, the others keep humming along. Kafka ensures message d
 3. **Shopping Experience**: Customer adds items → Shopping Basket validates against current stock
 4. **Purchase Flow**: Purchase triggers stock deduction → Updates published to Kafka → All services stay synchronized
 
-## Quick Start Guide 🚀
+## Quick Start Guide 
 
 ### Prerequisites
 - Docker & Docker Compose
@@ -47,21 +47,21 @@ That's it! Docker Compose orchestrates the entire ecosystem for you.
 
 ### Access Points
 
-#### 🛍️ **Shopping Basket Interface**
+####  **Shopping Basket Interface**
 **URL**: `http://localhost:8080/`
 - Interactive web interface for customers
 - Add/remove items from basket  
 - View totals with automatic discount calculations
 - Complete purchases with real-time stock validation
 
-#### 🎛️ **Stock Manager Dashboard**
+####  **Stock Manager Dashboard**
 **URL**: `http://localhost:8080/StockManager/`
 - Administrative interface for inventory management
 - Create/update products and stock levels
 - Configure promotional offers (Instant & Conditional discounts)
 - Real-time inventory monitoring
 
-#### 🔍 **Kafka UI Dashboard**
+####  **Kafka UI Dashboard**
 **URL**: `http://localhost:8090/`
 - Monitor message flows in real-time
 - Inspect topic contents and consumer groups
